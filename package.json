@@ -1,6 +1,6 @@
 {
   "name": "dsh-lite-pet",
-  "version": "0.3.3",
+  "version": "0.4.0",
   "description": "轻量系统级桌宠：原生进程逐像素透明渲染，工作正文/等待确认/完成提示与余额查询联动，点击穿透",
   "type": "module",
   "main": "index.js",
@@ -51,7 +51,8 @@
     "prepack": "node tools/prepack-check.mjs"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.12.0",
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
@@ -59,11 +60,6 @@
     },
     "client": {
       "platform": "web"
-    },
-    "compatibility": {
-      "dshReleases": {
-        "0.2.1-rc.5": "compatible"
-      }
     }
   },
   "peerDependencies": {
